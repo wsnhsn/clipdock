@@ -8,7 +8,7 @@ import { ThemeProvider } from '@/components/theme-provider';
 import { Header, Footer } from '@/components/layout';
 import './globals.css';
 export const metadata: Metadata = {
-  title: { default: 'ClipDock — Copy here. Continue there.', template: '%s · ClipDock' },
+  title: 'ClipDock',
   description:
     'Move text, links, and code between devices with a temporary access code. No account needed.',
   robots: { index: false, follow: false },
