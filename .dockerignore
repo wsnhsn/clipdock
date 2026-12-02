@@ -1,0 +1,14 @@
+node_modules
+.next
+.data
+.git
+.env*
+!.env.example
+test-results
+tests
+docs
+*.md
+Dockerfile
+docker-compose.yml
+.dockerignore
+tsconfig.tsbuildinfo

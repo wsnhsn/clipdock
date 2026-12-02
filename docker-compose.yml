@@ -1,0 +1,22 @@
+# Coolify: choose "Docker Compose" as the build pack, set the variables below in the
+# Environment Variables tab, and point your domain at port 3000. Run a single instance.
+services:
+  clipdock:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    expose:
+      - '3000'
+    environment:
+      - APP_ORIGIN=${APP_ORIGIN}
+      - CLIP_ENCRYPTION_KEYS=${CLIP_ENCRYPTION_KEYS}
+      - CLIP_ACTIVE_KEY_ID=${CLIP_ACTIVE_KEY_ID:-v1}
+      - CODE_HASH_KEY=${CODE_HASH_KEY}
+      - RATE_LIMIT_HASH_KEY=${RATE_LIMIT_HASH_KEY}
+      - TRUSTED_IP_HEADER=${TRUSTED_IP_HEADER:-x-real-ip}
+    volumes:
+      - clipdock-data:/data
+
+volumes:
+  clipdock-data:
